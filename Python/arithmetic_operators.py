@@ -1,12 +1,12 @@
-# Operators
+# Opernum1tors
 
-a = 10
-b = 20
+num1 = 10
+num2 = 20
 
-print(a + b)
-print(a - b)
-print(a * b)
-print(a / b)
-print(a // b)
-print(a % b)
-print(a ** b)
+print(num1 + num2)
+print(num1 - num2)
+print(num1 * num2)
+print(num1 / num2)
+print(num1 // num2)
+print(num1 % num2)
+print(num1 ** num2)
